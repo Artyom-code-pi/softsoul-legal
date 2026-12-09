@@ -367,6 +367,41 @@ footer a{color:#2D1F33}
         <a class="badge-link" href="https://play.google.com/store/apps/details?id=com.softsoul.mobile"><img src="img/google-play-badge.png" alt="Get it on Google Play" height="50" style="height:50px;width:auto"></a>
       </div>
       <p class="small" style="color:#4A3466">On iPhone and Android. Launching in the UK first. 18+.</p>
+      <form class="wl" id="wlForm" novalidate style="max-width:420px;margin:18px auto 0;text-align:left">
+        <p style="text-align:center;font-weight:600;margin:0 0 8px">Not in the UK? Tell me when it arrives in your country.</p>
+        <label class="small" for="wlEmail">Email</label>
+        <input id="wlEmail" name="email" type="email" autocomplete="email" required style="width:100%;padding:12px;margin:4px 0 10px;border:1px solid #C9B8DD;border-radius:10px;font-size:16px;box-sizing:border-box">
+        <label class="small" for="wlCountry">Country</label>
+        <select id="wlCountry" name="country" required style="width:100%;padding:12px;margin:4px 0 10px;border:1px solid #C9B8DD;border-radius:10px;font-size:16px;background:#fff;box-sizing:border-box"><option value="">Choose your country</option><option value="US">United States</option><option value="CA">Canada</option><option value="AU">Australia</option><option value="NZ">New Zealand</option><option value="IE">Ireland</option><option value="DE">Germany</option><option value="FR">France</option><option value="ES">Spain</option><option value="IT">Italy</option><option value="NL">Netherlands</option><option value="SE">Sweden</option><option value="NO">Norway</option><option value="DK">Denmark</option><option value="FI">Finland</option><option value="PL">Poland</option><option value="PT">Portugal</option><option value="CH">Switzerland</option><option value="AT">Austria</option><option value="BE">Belgium</option><option value="IN">India</option><option value="SG">Singapore</option><option value="AE">United Arab Emirates</option><option value="ZA">South Africa</option><option value="BR">Brazil</option><option value="MX">Mexico</option><option value="JP">Japan</option><option value="KR">South Korea</option><option value="OTHER">Other country</option></select>
+        <label class="small" for="wlPlatform">Phone</label>
+        <select id="wlPlatform" name="platform" style="width:100%;padding:12px;margin:4px 0 10px;border:1px solid #C9B8DD;border-radius:10px;font-size:16px;background:#fff;box-sizing:border-box"><option value="">Not sure</option><option value="ios">iPhone</option><option value="android">Android</option></select>
+        <div style="position:absolute;left:-9999px" aria-hidden="true"><input name="website" id="wlWebsite" tabindex="-1" autocomplete="off"></div>
+        <label class="small" style="display:flex;gap:8px;align-items:flex-start;margin:6px 0 12px"><input type="checkbox" id="wlConsent" style="margin-top:3px"><span>I agree to be emailed once when SoftSoul launches in my country. You can unsubscribe any time. See the <a href="privacy.html">privacy policy</a>.</span></label>
+        <button type="submit" id="wlBtn" style="width:100%;padding:13px;border:0;border-radius:999px;background:#4A3466;color:#fff;font-size:16px;font-weight:600;cursor:pointer">Notify me</button>
+        <p class="small" id="wlMsg" role="status" aria-live="polite" style="text-align:center;margin:10px 0 0"></p>
+      </form>
+      <script>
+      (function(){
+        var f=document.getElementById("wlForm"); if(!f) return;
+        var msg=document.getElementById("wlMsg"), btn=document.getElementById("wlBtn");
+        f.addEventListener("submit",function(e){
+          e.preventDefault();
+          var email=document.getElementById("wlEmail").value.trim(), country=document.getElementById("wlCountry").value;
+          if(!email||email.indexOf("@")<1){msg.textContent="Please enter a valid email.";return;}
+          if(!country){msg.textContent="Please choose your country.";return;}
+          if(!document.getElementById("wlConsent").checked){msg.textContent="Please tick the box to agree.";return;}
+          btn.disabled=true; msg.textContent="Sending…";
+          fetch("https://softsoul.onrender.com/api/launch-list/web",{method:"POST",headers:{"Content-Type":"application/json"},
+            body:JSON.stringify({email:email,country:country,platform:document.getElementById("wlPlatform").value||undefined,consent:true,website:document.getElementById("wlWebsite").value,language:(navigator.language||"").slice(0,2)})})
+          .then(function(r){return r.json().catch(function(){return {};}).then(function(b){return {ok:r.ok,b:b};});})
+          .then(function(x){
+            if(x.ok){msg.textContent="Thank you! Check your email and tap the link to confirm.";f.reset();}
+            else{msg.textContent=(x.b&&x.b.error)||"Something went wrong. Please try again.";}
+            btn.disabled=false;
+          }).catch(function(){msg.textContent="Couldn't connect. Please try again.";btn.disabled=false;});
+        });
+      })();
+      </script>
       <div class="orb-stage" id="joinOrb">
         <canvas class="orb-cv" id="orbJoin" aria-hidden="true"></canvas>
         <div class="orb-fallback" aria-hidden="true"></div>

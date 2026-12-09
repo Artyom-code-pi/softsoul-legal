@@ -137,6 +137,10 @@ As part of the safety check on each message and call, SoftSoul looks for clear s
 
 SoftSoul is not an emergency service. If you are in immediate danger, contact your local emergency services. In the UK and Ireland, Samaritans are available on 116 123.
 
+## Launch waiting list
+
+If you join our waiting list on softsoul.app, we collect your email address, your country and, if you choose to tell us, whether you use iPhone or Android. We use them only to email you once when SoftSoul launches in your country. We first send you a confirmation email and only add you to the list once you click the link. Your consent is the legal basis. Every email has an unsubscribe link, and you can also write to us and ask us to delete your details. Our email provider (Resend) sends these emails for us.
+
 ## Changes
 
 If we change this policy, we will update the date above and tell you in the app if the change is significant.
