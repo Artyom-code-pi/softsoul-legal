@@ -1,0 +1,16 @@
+# SoftSoul
+
+> An AI friend you can text or call. She remembers what matters to you and checks in during your day. For adults 18+. Not therapy, medical advice or an emergency service.
+
+- Platforms: iPhone (App Store) and Android (Google Play), launching in the UK first
+- Languages: English, Ukrainian, Russian, Hungarian, Polish, Romanian, Punjabi, Urdu
+- Free to try: 24 messages (up to 8 a day), one 3-minute voice call, check-ins, mood log, journal
+- SoftSoul Plus: £9.99 a month or £79.99 a year; 25 messages a day, 30 call minutes a month
+- Prices checked 12 December 2026
+
+## Pages
+- [Home](https://softsoul.app/)
+- [SoftSoul vs Onsen](https://softsoul.app/vs/onsen/)
+- [Support](https://softsoul.app/support.html)
+- [Privacy](https://softsoul.app/privacy.html)
+- [Terms](https://softsoul.app/terms.html)

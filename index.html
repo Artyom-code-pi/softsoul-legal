@@ -10,6 +10,15 @@
 <meta property="og:title" content="SoftSoul: Someone who listens. And remembers.">
 <meta property="og:description" content="An AI friend you can text or call. Now on the App Store (UK).">
 <meta property="og:url" content="https://softsoul.app/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://softsoul.app/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SoftSoul: Someone who listens. And remembers.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SoftSoul: Someone who listens. And remembers.">
+<meta name="twitter:description" content="An AI friend you can text or call. She remembers what matters to you.">
+<meta name="twitter:image" content="https://softsoul.app/img/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
@@ -134,7 +143,25 @@ nav{position:sticky;top:10px;z-index:20;margin:10px auto 0;max-width:1076px;widt
 .tick{position:absolute;top:86px;font:500 .74rem var(--display);color:var(--ink-soft);transform:translateX(-50%);font-variant-numeric:tabular-nums}
 .dial-foot{display:flex;flex-wrap:wrap;gap:6px 28px;color:var(--ink-soft);font-size:1rem}
 .dial-foot b{color:var(--ink);font-weight:500}
+.b-journal{grid-column:span 12;background:var(--sage);border-radius:12px 44px 44px 44px}
+.b-journal p{max-width:40em}
 @media (max-width:860px){.b-talk,.b-mem{grid-column:span 12}}
+
+.tongues{font:600 1.02rem var(--display);max-width:28em}
+
+/* pricing */
+.pricing{padding:clamp(56px,9vw,104px) 0 0}
+.pricing .lead{margin-top:14px}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+.plan{background:#FFF0DF;border-radius:36px;padding:clamp(24px,3.4vw,38px);box-shadow:inset 0 0 0 2px #FFD9BD}
+.plan-plus{background:var(--lilac);box-shadow:none}
+.plan .price{font:800 3rem/1.1 var(--display);margin:10px 0 2px}
+.plan .price small{font:500 1rem var(--display)}
+.plan .alt{font:600 1rem var(--display)}
+.plan ul{margin:16px 0 0;padding-left:1.2em;display:grid;gap:8px}
+.fine{font-size:.95rem;color:var(--ink-soft);margin-top:18px;max-width:52em}
+@media (max-width:760px){.plans{grid-template-columns:1fr}}
+.proof{text-align:center;font:600 1.1rem var(--display);padding:40px 22px 0}
 
 /* safety */
 .safety{background:var(--sage);color:var(--forest);padding:clamp(56px,9vw,104px) 0;border-radius:56px 56px 0 0}
@@ -198,6 +225,9 @@ footer a{color:#2D1F33}
   .dot,.row{transition:none}
 }
 </style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://softsoul.app/#org", "name": "SoftSoul", "url": "https://softsoul.app/", "email": "softsoul.app@gmail.com", "logo": "https://softsoul.app/img/og.png"}, {"@type": "SoftwareApplication", "name": "SoftSoul", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS, Android", "url": "https://softsoul.app/", "downloadUrl": ["https://apps.apple.com/app/id6814629617", "https://play.google.com/store/apps/details?id=com.softsoul.mobile"], "publisher": {"@id": "https://softsoul.app/#org"}, "description": "An AI friend you can text or call. She remembers what matters to you and checks in during your day.", "offers": [{"@type": "Offer", "name": "Try it free", "price": "0", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "SoftSoul Plus, monthly", "price": "9.99", "priceCurrency": "GBP"}, {"@type": "Offer", "name": "SoftSoul Plus, yearly", "price": "79.99", "priceCurrency": "GBP"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is SoftSoul free?", "acceptedAnswer": {"@type": "Answer", "text": "It's free to try: 24 messages (up to 8 a day), one 3-minute call, check-ins, mood log and journal. SoftSoul Plus is £9.99 a month or £79.99 a year, with 25 messages a day and 30 call minutes a month."}}, {"@type": "Question", "name": "Is Soul a therapist?", "acceptedAnswer": {"@type": "Answer", "text": "No. Soul is an AI friend, not therapy and not medical advice. If you're struggling, she'll encourage you to reach out to real people and will point you to crisis lines."}}, {"@type": "Question", "name": "What does Soul remember, and who can see it?", "acceptedAnswer": {"@type": "Answer", "text": "She remembers the things that matter in your chats, like names, plans and worries. You can see every memory in the app and delete any of it, or delete your whole account. Read the privacy policy for details."}}, {"@type": "Question", "name": "Can I talk to her out loud?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can text, or start a voice call and just talk."}}, {"@type": "Question", "name": "Which phones does it work on?", "acceptedAnswer": {"@type": "Answer", "text": "iPhone, from the App Store, and Android, from Google Play. We're launching in the UK first."}}, {"@type": "Question", "name": "How is SoftSoul different from Onsen?", "acceptedAnswer": {"@type": "Answer", "text": "Both remember what you tell them. See our honest SoftSoul vs Onsen comparison."}}, {"@type": "Question", "name": "Who is it for?", "acceptedAnswer": {"@type": "Answer", "text": "Adults, 18 and over. It isn't for anyone under 18, and it isn't for people looking for therapy or emergency help."}}]}]}
+</script>
 </head>
 <body>
 
@@ -207,9 +237,10 @@ footer a{color:#2D1F33}
     <div class="links">
       <a class="t" href="#day">A day with Soul</a>
       <a class="t" href="#safety">Safety</a>
+      <a class="t" href="#pricing">Pricing</a>
       <a class="t" href="#partner">Partner</a>
       <a class="t" href="#faq">FAQ</a>
-      <a class="btn btn-main" href="#join">Get the app</a>
+      <a class="btn btn-main js-store" href="https://apps.apple.com/app/id6814629617">Get the app</a>
     </div>
   </div>
 </nav>
@@ -221,12 +252,13 @@ footer a{color:#2D1F33}
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <h1 id="h1"><span class="ln">Someone who</span> <span class="ln">listens.</span> <span class="ln hl">And remembers.</span></h1>
-        <p class="lead">SoftSoul is an AI friend you can text or call. Vent about your day, and Soul will ask how it went tomorrow.</p>
+        <p class="lead">It's 11pm and you can't sleep on it. Text or call Soul instead. SoftSoul is an AI friend: vent about your day, without worrying you're a burden, and she'll ask how it went tomorrow.</p>
+        <p class="tongues">Talk in your own language. Soul speaks eight, including Ukrainian, Polish, Punjabi and Urdu.</p>
         <div class="cta-row">
-          <a class="btn btn-main" href="#join">Get the app</a>
+          <a class="btn btn-main js-store" href="https://apps.apple.com/app/id6814629617">Get the app</a>
           <a class="btn btn-line" href="#day">See a day with Soul</a>
         </div>
-        <p class="small">Free to start. On the App Store now. 18+. No sign-up needed.</p>
+        <p class="small">Free to start on iPhone and Android. 18+. No sign-up needed.</p>
       </div>
       <div class="orb-stage" id="heroOrb">
         <canvas class="orb-cv" id="orbHero" role="button" tabindex="0" aria-label="Soul, a glowing orb. Tap to make her glow."></canvas>
@@ -264,7 +296,7 @@ footer a{color:#2D1F33}
 
   <section class="what" aria-labelledby="what-t">
     <div class="wrap">
-      <h2 id="what-t">Three simple things, done really well.</h2>
+      <h2 id="what-t">Four simple things, done really well.</h2>
       <div class="bento">
         <div class="block b-talk">
           <h3>Text or call</h3>
@@ -279,6 +311,10 @@ footer a{color:#2D1F33}
             <span class="mchip">Interview at 11 on Tuesday<span aria-hidden="true">×</span></span>
             <span class="mchip">Mum's flat move, next month<span aria-hidden="true">×</span></span>
           </div>
+        </div>
+        <div class="block b-journal">
+          <h3>Journal and mood, together</h3>
+          <p>Blank page? There's a fresh question to start you off. Log how you feel with a short note, and get a short summary of your week every Sunday. With memory on, Soul knows how your week has been.</p>
         </div>
         <div class="block b-check">
           <div class="dial-head">
@@ -297,7 +333,7 @@ footer a{color:#2D1F33}
           <div class="dial-foot">
             <span id="count"><b>6 check-ins</b> on an example day</span>
             <span>Times move a little every day</span>
-            <span>Never at night</span>
+            <span>No check-ins while you sleep</span>
           </div>
         </div>
       </div>
@@ -329,6 +365,9 @@ footer a{color:#2D1F33}
     <div class="wrap">
       <h2 id="partner-t">Partner with SoftSoul</h2>
       <p class="lead">SoftSoul is built by a small independent team. If you think we could do something good together, we'd like to hear from you.</p>
+      <!-- STUB: founder. Add a real photo, name, one line on why you built this, and a LinkedIn or X link.
+      <div class="founder"><img src="img/founder.jpg" alt="[name]" width="96" height="96"><p><b>[name]</b>, founder. "[why I built this]" <a href="[profile link]">[LinkedIn]</a></p></div>
+      -->
       <div class="rows">
         <a class="row" href="mailto:softsoul.app@gmail.com?subject=Partnership%3A%20creator%20or%20community"><h3>Creators and communities</h3><p>Share SoftSoul with your audience, or build something around it with us.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M4 10h11M10 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         <a class="row" href="mailto:softsoul.app@gmail.com?subject=Partnership%3A%20organisation"><h3>Organisations and wellbeing</h3><p>Schools, employers, charities and communities who want to offer people a kind place to talk.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M4 10h11M10 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
@@ -341,6 +380,46 @@ footer a{color:#2D1F33}
     </div>
   </section>
 
+  <section class="pricing" id="pricing" aria-labelledby="price-t">
+    <div class="wrap">
+      <h2 id="price-t">What it costs</h2>
+      <p class="lead">Start free, without signing up. Pay only if you want Soul every day.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Try it free</h3>
+          <p class="price">£0</p>
+          <ul>
+            <li>24 messages to get to know Soul (up to 8 a day)</li>
+            <li>One 3-minute voice call</li>
+            <li>Check-ins</li>
+            <li>Mood log and journal</li>
+          </ul>
+        </div>
+        <div class="plan plan-plus">
+          <h3>SoftSoul Plus</h3>
+          <p class="price">£9.99 <small>a month</small></p>
+          <p class="alt">or £79.99 a year: £6.67 a month, save 33%</p>
+          <ul>
+            <li>25 messages a day</li>
+            <li>30 minutes of voice calls a month</li>
+            <li>Check-ins, mood log and journal</li>
+            <li>First week free for new subscribers (15 call minutes that week)</li>
+          </ul>
+        </div>
+      </div>
+      <p class="fine">Payment is handled by Apple or Google. Plus renews automatically until you cancel; cancel any time in your App Store or Google Play subscriptions, at least 24 hours before renewal. The price is shown in the app before you buy. Crisis messages are never blocked by limits.</p>
+    </div>
+  </section>
+
+  <!-- Shows by itself once the App Store has at least 5 UK ratings. Add dated press mentions inside. -->
+  <aside class="proof" id="proof" hidden aria-label="App Store rating"><p id="proofText"></p></aside>
+
+  <!-- STUB: user stories. Publish only real quotes, with permission. Remove the comment markers when ready.
+  <section class="stories" aria-labelledby="stories-t"><div class="wrap"><h2 id="stories-t">What people say</h2>
+    <blockquote><p>"[their words]"</p><footer>[first name], [context]</footer></blockquote>
+  </div></section>
+  -->
+
   <section class="faq" id="faq" aria-labelledby="faq-t">
     <div class="wrap faq-grid">
       <div class="faq-side">
@@ -348,12 +427,13 @@ footer a{color:#2D1F33}
         <p class="lead">Not answered here? Email <a href="mailto:softsoul.app@gmail.com">softsoul.app@gmail.com</a>.</p>
       </div>
       <div>
-        <details><summary>Is SoftSoul free?</summary><p>Yes, it's free to start. There's an optional paid plan, Plus, for people who want more.</p></details>
+        <details><summary>Is SoftSoul free?</summary><p>It's free to try: 24 messages (up to 8 a day), one 3-minute call, check-ins, mood log and journal. SoftSoul Plus is £9.99 a month or £79.99 a year, with 25 messages a day and 30 call minutes a month.</p></details>
         <details><summary>Is Soul a therapist?</summary><p>No. Soul is an AI friend, not therapy and not medical advice. If you're struggling, she'll encourage you to reach out to real people and will point you to crisis lines.</p></details>
         <details><summary>What does Soul remember, and who can see it?</summary><p>She remembers the things that matter in your chats, like names, plans and worries. You can see every memory in the app and delete any of it, or delete your whole account. Read the <a href="https://softsoul.app/privacy.html">privacy policy</a> for details.</p></details>
         <details><summary>Can I talk to her out loud?</summary><p>Yes. You can text, or start a voice call and just talk.</p></details>
         <details><summary>Which phones does it work on?</summary><p>iPhone, from the App Store, and Android, from Google Play. We're launching in the UK first.</p></details>
-        <details><summary>Who is it for?</summary><p>Adults, 18 and over.</p></details>
+        <details><summary>How is SoftSoul different from Onsen?</summary><p>Both remember what you tell them. See our honest <a href="/vs/onsen/">SoftSoul vs Onsen</a> comparison.</p></details>
+        <details><summary>Who is it for?</summary><p>Adults, 18 and over. It isn't for anyone under 18, and it isn't for people looking for therapy or emergency help.</p></details>
       </div>
     </div>
   </section>
@@ -418,6 +498,8 @@ footer a{color:#2D1F33}
       <a href="https://softsoul.app/support.html">Support</a>
       <a href="https://softsoul.app/privacy.html">Privacy</a>
       <a href="https://softsoul.app/terms.html">Terms</a>
+      <a href="#pricing">Pricing</a>
+      <a href="/vs/onsen/">SoftSoul vs Onsen</a>
       <a href="#partner">Partner with us</a>
       <a href="mailto:softsoul.app@gmail.com">Contact</a>
     </div>
@@ -606,6 +688,17 @@ initOrb(document.getElementById('orbJoin'),{palette:1,startAt:9000});
   [].forEach.call(document.querySelectorAll('.levels button'),function(b){b.addEventListener('click',function(){show(b.dataset.level)})});
   show('normal');
 })();
+</script>
+<script>
+/* "Get the app" goes straight to the right store */
+if(/android/i.test(navigator.userAgent)){[].forEach.call(document.querySelectorAll('.js-store'),function(a){a.href='https://play.google.com/store/apps/details?id=com.softsoul.mobile';});}
+/* App Store rating, shown only once there are enough real ratings */
+fetch('https://itunes.apple.com/lookup?id=6814629617&country=gb').then(function(r){return r.json();}).then(function(d){
+  var a=d.results&&d.results[0];
+  if(!a||!(a.userRatingCount>=5)) return;
+  document.getElementById('proofText').textContent='★ '+a.averageUserRating.toFixed(1)+' on the App Store (UK), from '+a.userRatingCount+' ratings';
+  document.getElementById('proof').hidden=false;
+}).catch(function(){});
 </script>
 </body>
 </html>
