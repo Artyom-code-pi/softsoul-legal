@@ -1,6 +1,6 @@
 # SoftSoul Terms of Use
 
-Last updated: 3 November 2026
+Last updated: 13 December 2026
 
 ## About these terms
 
@@ -28,21 +28,24 @@ AI replies can be wrong, incomplete or unexpected. Use your own judgement about 
 
 ## Free and Plus
 
-SoftSoul is free to use with daily limits. The free plan includes 5 messages to Soul a day, check-ins, mood tracking and the journal. It does not include voice calls.
+SoftSoul is free to try. The free plan includes 24 messages to Soul (up to 8 a day) and one 3-minute voice call, plus check-ins, mood tracking and the journal. Some accounts created before 13 November 2026 have 5 messages a day instead, without calls.
 
-**SoftSoul Plus** costs £7.99 a month or £49.99 a year and includes 50 messages a day and 60 minutes of voice calls a month. Prices shown in the app are the ones that apply to you and include VAT where it applies. Unused messages or call minutes don't carry over.
+**SoftSoul Plus** costs £9.99 a month or £79.99 a year and includes 25 messages a day and 30 minutes of voice calls a month. New subscribers get the first week free, with 15 call minutes that week. Prices shown in the app are the ones that apply to you and include VAT where it applies. Unused messages or call minutes don't carry over.
 
-We may change what each plan includes or its price. If we raise the price of your Plus subscription, Apple will tell you in advance and, where required, ask you to agree before it renews at the new price.
+We may change what each plan includes or its price. If we raise the price of your Plus subscription, Apple or Google will tell you in advance and, where required, ask you to agree before it renews at the new price.
 
 ## Paying, renewing and cancelling
 
-Plus is bought through the App Store and charged to your Apple ID. It **renews automatically** at the end of each month or year unless you cancel at least 24 hours before the current period ends. You can manage or cancel it at any time in your iPhone's Settings → your name → Subscriptions, or from SoftSoul's Plus screen.
+Plus is bought through the App Store and charged to your Apple ID, or through Google Play and charged to your Google account. It **renews automatically** at the end of each month or year (after the free week, if you have one) unless you cancel at least 24 hours before the current period ends. You can manage or cancel it at any time from SoftSoul's Plus screen, or:
+
+- **iPhone:** Settings → your name → Subscriptions
+- **Android:** Google Play → your profile picture → Payments & subscriptions → Subscriptions
 
 If you cancel, Plus keeps working until the end of the period you have paid for, then your account moves to the free plan. Your chats, journal and memories stay.
 
-Refunds are handled by Apple under its own rules: you can ask for one at reportaproblem.apple.com. Your legal rights as a consumer are not affected.
+Refunds are handled by Apple or Google under their own rules. For Apple, ask at reportaproblem.apple.com; for Google, see Google Play's refund help. Your legal rights as a consumer are not affected.
 
-Deleting your SoftSoul account does not cancel a Plus subscription. Cancel it in your Apple settings too, or Apple will keep charging you.
+Deleting your SoftSoul account does not cancel a Plus subscription. Cancel it with Apple or Google too, or you will keep being charged.
 
 ## App Store
 

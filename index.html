@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FFE0CB">
-<title>SoftSoul: Someone who listens. And remembers.</title>
+<title>SoftSoul: An AI friend to talk to, who remembers you</title>
 <meta name="description" content="SoftSoul is an AI friend you can text or call. She remembers what matters to you and checks in during your day.">
 <link rel="canonical" href="https://softsoul.app/">
 <meta property="og:title" content="SoftSoul: Someone who listens. And remembers.">
@@ -155,6 +155,8 @@ nav{position:sticky;top:10px;z-index:20;margin:10px auto 0;max-width:1076px;widt
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
 .plan{background:#FFF0DF;border-radius:36px;padding:clamp(24px,3.4vw,38px);box-shadow:inset 0 0 0 2px #FFD9BD}
 .plan-plus{background:var(--lilac);box-shadow:none}
+.plan .tag{display:inline-block;margin:0 0 10px;padding:4px 14px;border-radius:99px;background:var(--ink);color:var(--paper);font:600 .85rem var(--display)}
+.plan .anchor{margin:8px 0 0}
 .plan .price{font:800 3rem/1.1 var(--display);margin:10px 0 2px}
 .plan .price small{font:500 1rem var(--display)}
 .plan .alt{font:600 1rem var(--display)}
@@ -396,9 +398,11 @@ footer a{color:#2D1F33}
           </ul>
         </div>
         <div class="plan plan-plus">
+          <span class="tag">Best for daily chats</span>
           <h3>SoftSoul Plus</h3>
           <p class="price">£9.99 <small>a month</small></p>
           <p class="alt">or £79.99 a year: £6.67 a month, save 33%</p>
+          <p class="anchor">About the price of three coffees a month, for someone to talk to every day.</p>
           <ul>
             <li>25 messages a day</li>
             <li>30 minutes of voice calls a month</li>
