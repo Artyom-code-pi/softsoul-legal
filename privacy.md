@@ -20,13 +20,13 @@ SoftSoul is an AI companion for conversation, journalling and tracking how you f
 
 ## What we collect
 
-- **Account details:** your email address and a securely hashed password, handled by our authentication provider. We never store your password in readable form.
-- **Profile:** the name you choose and what you use SoftSoul for.
+- **Account details:** your email address and a securely hashed password, handled by our authentication provider. We never store your password in readable form. If you sign in with Apple or Google instead, we receive your email address and the basic account details they share, such as your name.
+- **Profile:** the name you choose, your language and how you like Soul to talk to you.
 - **Gender preference:** Female, Male or Prefer not to say, collected only so SoftSoul can phrase replies naturally in languages with grammatical gender. Prefer not to say uses neutral wording.
 - **Crisis support country:** taken automatically from your phone's region setting (not GPS), stored as an ISO country code and checked again when you open the app. If your phone does not provide a recognised region, we use general crisis resources.
 - **Conversations:** messages you send and SoftSoul's replies.
 - **Journal entries and mood entries**, including any notes you add.
-- **Memories:** if you turn Memory on, short facts drawn from your conversations. Memory is off by default. See the Memories section below for details and controls.
+- **Memories:** short facts drawn from your conversations. Memory is switched on when you set up SoftSoul, and you can switch it off in Profile. See the Memories section below for details and controls.
 - **Safety records:** if a conversation suggests you may be at risk of harming yourself, we keep a record of how SoftSoul responded so we can check our safety features work.
 - **Voice calls:** when you talk to Soul by voice, your speech is streamed live so Soul can hear and answer. We save the words of the call (a transcript) in your chat, like typed messages. We do not keep recordings of your voice.
 - **Ratings and reactions:** if you rate a reply or react to one with an emoji, we keep that rating so we can improve Soul. When you rate a reply with 👍 or 👎, we may read that reply, a few messages around it and any note you add, without your name, to understand what worked or went wrong.
@@ -36,12 +36,12 @@ SoftSoul is an AI companion for conversation, journalling and tracking how you f
 - **Music and favourites (optional):** if you connect Apple Music or Spotify, we receive what you recently played, play most and recently added, and SoftSoul turns it into a few short taste memories (for example "loves Ukrainian rock"). If you pick favourite films, TV shows or books, we keep your picks.
 - **Notification settings:** a device token so we can send check-ins and reminders. When you finish setting up SoftSoul, we ask for notification permission and switch on check-ins and the mood reminder. You can change or switch them off in Profile at any time.
 - **Install ID (preventing abuse of the free limits):** the app creates a random install ID and keeps it in your phone's secure storage (on iPhone, the keychain, so it can survive deleting and reinstalling the app). It is sent with your requests so that accounts made on the same phone share the same free limits and the free limits cannot be used over and over. We keep only a scrambled (hashed) version of it, never the ID itself. It is random, it is not your phone's own device identifier, and we do not use it to track you across other apps or websites. It is deleted when you delete your account.
-- **Trying Soul before signing up:** you can chat with Soul as a guest before making an account. Guest chats are kept like any other chat. If you don't make an account, the guest account and its chats are deleted after 7 days.
+- **Using Soul without an account:** you can chat with Soul as a guest. Guest chats are kept like any other chat. If you don't make an account, the guest account and everything in it is deleted after 30 days without use (unless it has SoftSoul Plus).
 - **Age check:** to confirm you are 18 or over, we use Didit. You take a selfie in the app so Didit can estimate your age; if that isn't clear enough, Didit asks for a photo of an ID document. Didit receives these images, not us. We keep only the result (passed, failed or under review), Didit's reference number for the check and when it happened, never your photo, your ID or your date of birth.
-- **Subscriptions:** if you buy SoftSoul Plus, Apple handles the payment and we never see your card or bank details. We receive, through RevenueCat, which plan you have, when it started, renews or ends, and whether it was cancelled or refunded.
+- **Subscriptions:** if you buy SoftSoul Plus, Apple (on iPhone) or Google (on Android) handles the payment and we never see your card or bank details. We receive, through RevenueCat, which plan you have, when it started, renews or ends, and whether it was cancelled or refunded.
 - **Chat-day notes and short-lived notes:** if Memory is on, Soul writes one short private note about each day's chat, so it can keep the last week in mind. Soul may also keep a brief note about something you are going through or a story you are in the middle of, so a later check-in can ask how it went.
 - **Launch email list:** if you ask us to email you when SoftSoul launches (for example when deleting your account), we keep your email address for that one message.
-- **Usage information:** when you open the app, and how much AI processing each conversation used. This contains no conversation content.
+- **Usage information:** when you open the app, which screens you visit, and how much AI processing each conversation used. This contains no conversation content. See App and website analytics below.
 - **Crash reports:** technical error information, which we deliberately strip of all conversation content and any identifier.
 
 ## Sensitive information
@@ -52,7 +52,7 @@ The age check uses your selfie to estimate your age, which counts as biometric i
 
 ## Memories
 
-If you turn Memory on, Soul may remember things you tell it about people in your life, including health information such as an operation or an illness. This can include your children, for example their names, ages and birthdays, if you mention them. This helps make your conversations more personal.
+With Memory on, Soul may remember things you tell it about people in your life, including health information such as an operation or an illness. This can include your children, for example their names, ages and birthdays, if you mention them. This helps make your conversations more personal.
 
 This information comes only from what you say. Like your messages, it is processed by the service providers listed below so Soul can reply, and we never sell it or use it for advertising.
 
@@ -80,7 +80,7 @@ SoftSoul uses outside AI services to reply to you. We only send them what they n
 
 | Service | What it receives | Why |
 | --- | --- | --- |
-| **Anthropic** (Claude) | Your messages, the words of your calls, the memories and context Soul uses (such as your name, today's chat, calendar events and the weather) | Soul's text replies, saving memories, check-in messages, the safety check on each message, your weekly summary (only the parts you allowed), and answering your questions in the Help assistant (only the question and the last few help messages, never your chats or memories) |
+| **Anthropic** (Claude) | Your messages, the words of your calls, the memories and context Soul uses (such as your name, today's chat, calendar events and the weather) | Soul's text replies, looking things up on the web when a reply needs current facts, saving memories, check-in messages, the safety check on each message, your weekly summary (only the parts you allowed), and answering your questions in the Help assistant (only the question and the last few help messages, never your chats or memories) |
 | **OpenAI** | During voice calls: your voice, and the same context Soul uses for text. Occasionally messages, if a memory needs a backup check | Voice calls (hearing, thinking and speaking) and Soul's spoken voice |
 | **LiveKit** | Live call audio | Carrying the call between your phone and Soul |
 | **Deepgram** and **Cartesia** (through LiveKit) | Live call audio and Soul's spoken words, in some calls | Turning speech into text and text into speech |
@@ -98,19 +98,20 @@ Only service providers who help us run SoftSoul:
 - **Anthropic, OpenAI, LiveKit, Deepgram and Cartesia** (AI processing, see above)
 - **Expo, Apple Push Notification service and Google Firebase Cloud Messaging** (delivering notifications)
 - **Sentry** (crash reports, without conversation content)
-- **HeyCatch** (website analytics, see below)
+- **HeyCatch** (app and website analytics, see below)
+- **Apple and Google**, if you use them to sign in or to pay
 - **Open-Meteo** (weather): receives only a city name or time zone, never your account or messages
 - **postcodes.io** (UK postcode areas): receives only the first half of a UK postcode, if you gave one, never your account or messages
 - **Amazon Web Services** (key management): looks after the master keys that protect your encryption keys; it never receives your messages or other content
 - **Apple Music or Spotify**, only if you connect them: we read your listening from them; we send them nothing about your chats
 - **Didit** (age check): receives your selfie and, if needed, a photo of your ID document; it never receives your chats or other content
-- **RevenueCat** (subscription records): receives your SoftSoul account number and your App Store purchases from Apple, never your chats or other content
+- **RevenueCat** (subscription records): receives your SoftSoul account number and your purchases from the App Store or Google Play, never your chats or other content
 
 We share nothing else unless required by law.
 
 ## Where your information is stored
 
-Our database is in Ireland, our servers are in Germany and our encryption keys are managed in Sweden, all in the EU. Our AI and voice providers (Anthropic, OpenAI, LiveKit, Deepgram and Cartesia), our email provider (Resend), our subscription provider (RevenueCat) and our age-check provider (Didit) may process information in the United States and other countries. Where information leaves the UK, we rely on appropriate safeguards recognised under UK data protection law.
+Our database is in Ireland, our servers are in Germany and our encryption keys are managed in Sweden, all in the EU. Our AI and voice providers (Anthropic, OpenAI, LiveKit, Deepgram and Cartesia), our email provider (Resend), our analytics provider (HeyCatch), our subscription provider (RevenueCat) and our age-check provider (Didit) may process information in the United States and other countries. Where information leaves the UK, we rely on appropriate safeguards recognised under UK data protection law.
 
 ## How we keep it safe
 
@@ -149,7 +150,7 @@ You can also complain to the Information Commissioner's Office at ico.org.uk.
 
 ## Age
 
-SoftSoul is for people aged 18 and over. We do not knowingly collect information from anyone under 18. New accounts give a date of birth, which stays on the phone, and complete the age check described above. If your phone can, we also ask Apple (or Google Play) whether you are 18 or over: Apple shows its own screen, you choose whether to share, and we receive only "18 or over" or "under 18" and how Apple knows (for example, set by you or by a parent), never your birth date. If the answer is under 18, the account is paused.
+SoftSoul is for people aged 18 and over. We do not knowingly collect information from anyone under 18. You confirm that you are 18 or over before you start, and new accounts also complete the age check described above (guests do this when they make an account). If your phone can, we also ask Apple (or Google Play) whether you are 18 or over: Apple shows its own screen, you choose whether to share, and we receive only "18 or over" or "under 18" and how Apple knows (for example, set by you or by a parent), never your birth date. If the answer is under 18, the account is paused.
 
 As part of the safety check on each message and call, SoftSoul looks for clear signs that the person is under 18, such as stating their age or school year. If it finds one, the account is paused, and it is deleted after 30 days unless we confirm it was a mistake. For this we keep only how clear the sign was, the type of reason and the time, never the message itself. If your account was paused by mistake, email us.
 
@@ -161,9 +162,11 @@ SoftSoul is not an emergency service. If you are in immediate danger, contact yo
 
 If you join our waiting list on softsoul.app, we collect your email address, your country and, if you choose to tell us, whether you use iPhone or Android. We use them only to email you once when SoftSoul launches in your country. We first send you a confirmation email and only add you to the list once you click the link. Your consent is the legal basis. Every email has an unsubscribe link, and you can also write to us and ask us to delete your details. Our email provider (Resend) sends these emails for us.
 
-## Website analytics
+## App and website analytics
 
-On softsoul.app we use HeyCatch to see which pages are visited and what gets clicked, so we can improve the website. It stores a random identifier in your browser (cookies or local storage). It receives the pages you visit, your clicks and basic information about your browser and device. We have switched off its collection of IP addresses, and it does not record your screen.
+In the app we use HeyCatch to see which screens are used, so we can improve SoftSoul. It receives your SoftSoul account number, whether you are a guest, the screens you open and basic information about your phone and app version. It does not receive your messages, memories or journal, and we have switched off its collection of IP addresses.
+
+On softsoul.app we use HeyCatch to see which pages are visited and what gets clicked, so we can improve the website. It stores a random identifier in your browser (cookies or local storage). It receives the pages you visit, your clicks and basic information about your browser and device. We have switched off its collection of IP addresses, and it does not record your screen. Our website also loads its fonts from Google, so Google receives your IP address when a page loads.
 
 ## Changes
 
