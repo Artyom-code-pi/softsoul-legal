@@ -1,8 +1,8 @@
 // HeyCatch analytics for softsoul.app (https://heycatch.ai/agents.md).
 // IP collection is off: see "Website analytics" in privacy.md.
-import { init } from 'https://esm.sh/@heycatch/sdk@0.8.6';
+import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.6';
 
-init({
+analytics.init({
   projectKey: 'hck_pk_Ro83bhe8WLUZ41afmwMe-9ecZwVOssWc',
   site: 'landing',
   requestBatching: false,
