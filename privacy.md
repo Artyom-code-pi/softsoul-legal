@@ -6,7 +6,7 @@ crumb: "Privacy"
 ---
 # SoftSoul Privacy Policy
 
-Last updated: 29 October 2026
+Last updated: 13 December 2026
 
 ## Who we are
 
@@ -98,6 +98,7 @@ Only service providers who help us run SoftSoul:
 - **Anthropic, OpenAI, LiveKit, Deepgram and Cartesia** (AI processing, see above)
 - **Expo, Apple Push Notification service and Google Firebase Cloud Messaging** (delivering notifications)
 - **Sentry** (crash reports, without conversation content)
+- **HeyCatch** (website analytics, see below)
 - **Open-Meteo** (weather): receives only a city name or time zone, never your account or messages
 - **postcodes.io** (UK postcode areas): receives only the first half of a UK postcode, if you gave one, never your account or messages
 - **Amazon Web Services** (key management): looks after the master keys that protect your encryption keys; it never receives your messages or other content
@@ -159,6 +160,10 @@ SoftSoul is not an emergency service. If you are in immediate danger, contact yo
 ## Launch waiting list
 
 If you join our waiting list on softsoul.app, we collect your email address, your country and, if you choose to tell us, whether you use iPhone or Android. We use them only to email you once when SoftSoul launches in your country. We first send you a confirmation email and only add you to the list once you click the link. Your consent is the legal basis. Every email has an unsubscribe link, and you can also write to us and ask us to delete your details. Our email provider (Resend) sends these emails for us.
+
+## Website analytics
+
+On softsoul.app we use HeyCatch to see which pages are visited and what gets clicked, so we can improve the website. It stores a random identifier in your browser (cookies or local storage). It receives the pages you visit, your clicks and basic information about your browser and device. We have switched off its collection of IP addresses, and it does not record your screen.
 
 ## Changes
 
