@@ -1,0 +1,17 @@
+name: IndexNow ping
+on:
+  page_build:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tell search engines which pages are live
+        run: |
+          urls=$(grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' | jq -R . | jq -sc .)
+          curl --fail-with-body -sS https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"softsoul.app\",\"key\":\"2888a806eed1452c90c1ec33d68d6244\",\"urlList\":$urls}"
