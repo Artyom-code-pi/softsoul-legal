@@ -11,6 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check every sitemap page has a lastmod date
+        run: |
+          test "$(grep -c '<loc>' sitemap.xml)" = "$(grep -cE '<lastmod>[0-9]{4}-[0-9]{2}-[0-9]{2}</lastmod>' sitemap.xml)"
       - name: Check privacy policy wording
         run: |
           node - <<'NODE'

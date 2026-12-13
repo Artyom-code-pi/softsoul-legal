@@ -1,3 +1,9 @@
+---
+layout: default
+title: "SoftSoul Terms of Use: Free, Plus and your rights"
+description: "The terms for using SoftSoul: who can use it, what is free, what Plus costs, how renewal and cancelling work, and what to do in a crisis."
+crumb: "Terms"
+---
 # SoftSoul Terms of Use
 
 Last updated: 13 December 2026
